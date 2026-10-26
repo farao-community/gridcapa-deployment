@@ -92,7 +92,6 @@ logback:
   amqp:
     exchange: core-valid-intraday-task-manager-logs-exchange
 
-
 runner:
   parameters:
     MAX_SELECTED_VERTICES: 6
