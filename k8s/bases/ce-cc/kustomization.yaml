@@ -26,4 +26,4 @@ resources:
   - ce-cc-post-processing-configmap.yml
   - ce-cc-post-processing-deployment.yml
   - ce-cc-post-processing-service.yml
-  - ce-cc-minio-purge.yaml
+#  - ce-cc-minio-purge.yaml
