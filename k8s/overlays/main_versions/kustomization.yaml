@@ -46,7 +46,7 @@ images:
     newTag: 0.15.0
   - name: gridcapa-rao-runner
     newName: docker.io/farao/gridcapa-rao-runner-with-xpress
-    newTag: v1.46.1-CELTIC-SNAPSHOT-261123
+    newTag: v1.46.1-CE-SNAPSHOT-261209-1340
   - name: gridcapa-rao-failure-handler
     newName: docker.io/farao/gridcapa-rao-failure-handler
     newTag: v1.6.0
@@ -74,13 +74,13 @@ images:
     newTag: v1.9.0
   - name: gridcapa-ce-cc-runner
     newName: docker.io/farao/gridcapa-core-cc
-    newTag: v1.29.1-CELTIC-SNAPSHOT-261126
+    newTag: v1.29.1-CE-SNAPSHOT-261215-0840
   - name: gridcapa-ce-cc-task-manager
     newName: docker.io/farao/gridcapa-task-manager
     newTag: v1.40.0
   - name: gridcapa-ce-cc-post-processing
     newName: docker.io/farao/gridcapa-core-cc-post-processing
-    newTag: v1.25.1-CE-SNAPSHOT-261116
+    newTag: v1.25.1-CE-SNAPSHOT-261215-0840
     # CELTIC CC
   - name: gridcapa-celtic-cc-input-data-bridge
     newName: docker.io/farao/gridcapa-core-cc-data-bridge
@@ -96,13 +96,13 @@ images:
     newTag: v1.9.0
   - name: gridcapa-celtic-cc-runner
     newName: docker.io/farao/gridcapa-core-cc
-    newTag: v1.29.1-CELTIC-SNAPSHOT-261126
+    newTag: v1.29.1-CELTIC-SNAPSHOT-261215-0910
   - name: gridcapa-celtic-cc-task-manager
     newName: docker.io/farao/gridcapa-task-manager
     newTag: v1.40.0
   - name: gridcapa-celtic-cc-post-processing
     newName: docker.io/farao/gridcapa-core-cc-post-processing
-    newTag: v1.25.1-CELTIC-SNAPSHOT-261116
+    newTag: v1.25.1-CELTIC-SNAPSHOT-261215-0910
     # Core CC
   - name: gridcapa-core-cc-input-data-bridge
     newName: docker.io/farao/gridcapa-core-cc-data-bridge
@@ -118,7 +118,7 @@ images:
     newTag: v1.9.0
   - name: gridcapa-core-cc-runner
     newName: docker.io/farao/gridcapa-core-cc
-    newTag: v1.29.0
+    newTag: v1.30.0
   - name: gridcapa-core-cc-task-manager
     newName: docker.io/farao/gridcapa-task-manager
     newTag: v1.40.0
@@ -168,7 +168,7 @@ images:
     newTag: v1.9.0
   - name: gridcapa-swe-runner
     newName: docker.io/farao/gridcapa-swe-runner
-    newTag: v1.48.1-SNAPSHOT-261123
+    newTag: v1.49.0
   - name: gridcapa-swe-task-manager
     newName: docker.io/farao/gridcapa-task-manager
     newTag: v1.40.0
