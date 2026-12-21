@@ -74,13 +74,13 @@ images:
     newTag: v1.9.0
   - name: gridcapa-ce-cc-runner
     newName: docker.io/farao/gridcapa-core-cc
-    newTag: v1.29.1-CE-SNAPSHOT-261215-0840
+    newTag: v1.31.1-CE-SNAPSHOT-261221-1515
   - name: gridcapa-ce-cc-task-manager
     newName: docker.io/farao/gridcapa-task-manager
     newTag: v1.40.0
   - name: gridcapa-ce-cc-post-processing
     newName: docker.io/farao/gridcapa-core-cc-post-processing
-    newTag: v1.25.1-CE-SNAPSHOT-261215-0840
+    newTag: v1.26.1-CE-SNAPSHOT-261221-1533
     # CELTIC CC
   - name: gridcapa-celtic-cc-input-data-bridge
     newName: docker.io/farao/gridcapa-core-cc-data-bridge
