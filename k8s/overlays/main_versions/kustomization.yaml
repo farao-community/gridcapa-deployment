@@ -80,7 +80,7 @@ images:
     newTag: v1.40.0
   - name: gridcapa-ce-cc-post-processing
     newName: docker.io/farao/gridcapa-core-cc-post-processing
-    newTag: v1.26.1-CE-SNAPSHOT-261221-1533
+    newTag: v1.26.1-CE-SNAPSHOT-261223-1438
     # CELTIC CC
   - name: gridcapa-celtic-cc-input-data-bridge
     newName: docker.io/farao/gridcapa-core-cc-data-bridge
