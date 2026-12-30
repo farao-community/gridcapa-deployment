@@ -1,8 +1,4 @@
 INSERT INTO parameter (id, name, display_order, parameter_type, section_title, section_order, parameter_value)
-VALUES ('IS_PROJECTION_ACTIVE', 'IS VERTEX PROJECTION ON DOMAIN ACTIVE', 1, 'BOOLEAN', 'VERTICES PROJECTION', 0, 'true')
-    ON CONFLICT (id) DO
-UPDATE SET name = 'NUMBER OF MAX SELECTED VERTICES', display_order = 1, parameter_type = 'BOOLEAN', section_title = 'VERTICES PROJECTION', section_order = 0;
-INSERT INTO parameter (id, name, display_order, parameter_type, section_title, section_order, parameter_value)
 VALUES ('MAX_SELECTED_VERTICES', 'NUMBER OF MAX SELECTED VERTICES', 1, 'INT', 'VERTICES FILTERING', 1, '6')
     ON CONFLICT (id) DO
 UPDATE SET name = 'NUMBER OF MAX SELECTED VERTICES', display_order = 1, parameter_type = 'INT', section_title = 'VERTICES FILTERING', section_order = 1;
@@ -43,9 +39,9 @@ VALUES ('RAM_MARGIN', 'RAM MARGIN' , 1, 'INT', 'DICHOTOMY PARAMETERS', 4, '15')
     ON CONFLICT (id) DO
 UPDATE SET name = 'RAM MARGIN', display_order = 1, parameter_type = 'INT', section_title = 'DICHOTOMY PARAMETERS', section_order = 4;
 INSERT INTO parameter (id, name, display_order, parameter_type, section_title, section_order, parameter_value)
-VALUES ('MERGE_ANGLE', 'MERGE ANGLE' , 2, 'INT', 'DICHOTOMY PARAMETERS', 4, '1')
+VALUES ('MERGE_ANGLE', 'MERGE ANGLE' , 2, 'DOUBLE', 'DICHOTOMY PARAMETERS', 4, '0.5')
     ON CONFLICT (id) DO
-UPDATE SET name = 'MERGE ANGLE', display_order = 2, parameter_type = 'INT', section_title = 'DICHOTOMY PARAMETERS', section_order = 4;
+UPDATE SET name = 'MERGE ANGLE', display_order = 2, parameter_type = 'DOUBLE', section_title = 'DICHOTOMY PARAMETERS', section_order = 4;
 INSERT INTO parameter (id, name, display_order, parameter_type, section_title, section_order, parameter_value)
 VALUES ('FR_CNEC_COUNT_LIMIT', 'FRENCH CNEC COUNT LIMIT' , 3, 'INT', 'DICHOTOMY PARAMETERS', 4, '7')
     ON CONFLICT (id) DO
