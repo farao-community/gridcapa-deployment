@@ -7,8 +7,6 @@ services:
       - ./config/swe-btcc-process-metadata.json:/usr/local/apache2/htdocs/gridcapa/process-metadata.json:Z
     networks:
       - gridcapa
-    ports:
-      - "8080:80"
 
   swe-btcc-data-bridge:
     image: farao/gridcapa-data-bridge:latest
