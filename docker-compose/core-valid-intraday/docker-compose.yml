@@ -33,7 +33,7 @@ services:
       - gridcapa
 
   core-valid-intraday-runner:
-    image: farao/gridcapa-core-valid-intraday:test-debug-1
+    image: farao/gridcapa-core-valid-intraday:latest
     volumes:
       - ./config/core-valid-intraday-runner-application.yml:/config/application.yml
       - ../../configuration/core-valid-intraday-runner-itools-config.yml:/home/farao/.itools/config.yml
