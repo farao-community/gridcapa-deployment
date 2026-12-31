@@ -7,8 +7,6 @@ services:
       - ./config/core-process-metadata.json:/usr/local/apache2/htdocs/gridcapa/process-metadata.json:Z
     networks:
       - gridcapa
-    ports:
-      - "8080:80"
 
   core-valid-intraday-data-bridge:
     image: farao/gridcapa-data-bridge:latest
@@ -46,8 +44,6 @@ services:
       retries: 5
     networks:
       - gridcapa
-    ports:
-      - "8080:8080"
 
   core-valid-intraday-adapter:
     image: farao/gridcapa-core-valid-intraday-adapter:latest
